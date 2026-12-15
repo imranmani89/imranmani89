@@ -3,7 +3,7 @@
 
 - 👯 I’m looking to collaborate on DotNet projects. Also, I am keen to explore new cutting-edge technologies.
 
-- 📫 How to reach me: very simple. Just drop an email at imran89pieas@gmail.com.
+- 📫 How to reach me: very simple. Just drop an email at imran89pieas@gmail.com or contact me on LinkedIn at [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://pk.linkedin.com/in/imran-imtiaz-949624254)
 
 ![imranmani89's Stats](https://github-readme-stats.vercel.app/api?username=imranmani89&theme=vue&show_icons=true&hide_border=true&count_private=false)
 
