@@ -11,7 +11,7 @@ I architect and build modern, secure web applications using the .NET ecosystem a
 ![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)
 
 ### 🚀 What I'm Up To
-- 🔭 **Building:** Scalable applications with **.NET 5–9** and **Angular**.
+- 🔭 **Building:** Scalable applications with **.NET 5–11** and **Angular**.
 - 🛡️ **Researching:** Advanced security best practices for JS frameworks and libraries.
 - 🤖 **Exploring:** Practical applications and integration of **AI models**.
 - 🤝 **Collaborating:** Open to **.NET** projects and cutting-edge tech initiatives.
