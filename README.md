@@ -1,24 +1,30 @@
-### Hi there 👋
-- 🔭 I’m currently working on DotNet 5, 6, 7, 8, 9 based projects along with Angular Framework. Learning advanced security of JS frameworks and libraries. I am also tying up my shoes to enter into the AI models.
+## Hi there, I'm Imran 👋
 
-- 👯 I’m looking to collaborate on DotNet projects. Also, I am keen to explore new cutting-edge technologies.
+**Full-Stack Engineer | .NET & Angular Specialist | AI Enthusiast**
 
-- 📫 How to reach me: very simple. Just drop an email at imran89pieas@gmail.com or contact me on LinkedIn at [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://pk.linkedin.com/in/imran-imtiaz-949624254)
+I architect and build modern, secure web applications using the .NET ecosystem and Angular. Right now, I'm focused on hardening front-end JavaScript security and stepping into the world of AI model integration.
 
-![imranmani89's Stats](https://github-readme-stats.vercel.app/api?username=imranmani89&theme=vue&show_icons=true&hide_border=true&count_private=false)
+### 🛠️ Core Tech Stack
+![.NET](https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
+![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=c-sharp&logoColor=white)
+![Angular](https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)
 
-![imranmani89's Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=imranmani89&theme=vue&show_icons=true&hide_border=true&layout=compact)
-<!--
-**imranmani89/imranmani89** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 🚀 What I'm Up To
+- 🔭 **Building:** Scalable applications with **.NET 5–9** and **Angular**.
+- 🛡️ **Researching:** Advanced security best practices for JS frameworks and libraries.
+- 🤖 **Exploring:** Practical applications and integration of **AI models**.
+- 🤝 **Collaborating:** Open to **.NET** projects and cutting-edge tech initiatives.
 
-Here are some ideas to get you started:
+### 📫 Get in Touch
+Have a project in mind or want to collaborate? Drop me an email at **[imran89pieas@gmail.com](mailto:imran89pieas@gmail.com)** or connect with me directly:
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://pk.linkedin.com/in/imran-imtiaz-949624254)
+[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:imran89pieas@gmail.com)
+
+---
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=imranmani89&theme=vue&show_icons=true&hide_border=true&count_private=false" alt="imranmani89's Stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=imranmani89&theme=vue&show_icons=true&hide_border=true&layout=compact" alt="imranmani89's Top Languages" />
+</p>
